@@ -1,6 +1,6 @@
 # LCR-3 Measurement Interface
 
-This Python project presents two example scripts to configure and perform a measurement with a **Sciospec LCR-3** using a USB virtual COM port. The recorded measurement data are printed into the console as well as in a ".csv"-file.
+This Python project presents example scripts to configure and perform a measurement with a **Sciospec LCR-3** using a USB virtual COM port. The recorded measurement data are printed into the console as well as in a ".csv"-file.
 
 ### Features
 
@@ -28,7 +28,7 @@ This Python project presents two example scripts to configure and perform a meas
   - `pathlib`
 
 ## Protocol Support
-This project uses the official LCR-3 command set as described in the chapter "Standard Commands for Programmable Instruments (SCPI)" of the associated manual.
+This project uses the official LCR-3 command set as described in the chapter "Standard Commands for Programmable Instruments (SCPI)" of the associated manual. Furthermore, the alternative API called Sciospec COMInterface, which can be found here: https://docs.sciospec.com/, is exemplified here as well.
 
 ## Notes
 Compensation was left out.
