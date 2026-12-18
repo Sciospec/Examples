@@ -1,4 +1,4 @@
-# LCR-1 Measurement Interface
+# LCR-1 Measurement Interfaces
 
 This Python project presents example scripts to configure and perform a measurement with a **Sciospec LCR-1** using a USB virtual COM port. The recorded measurement data are printed into the console as well as in a ".csv"-file.
 
